@@ -31,7 +31,7 @@
             </div>
         </div>
 
-        <form>
+        <form id="formCadastro">
 
             <div class="input-group">
                 <label>Nome Completo</label>
@@ -50,7 +50,7 @@
                 <label>Celular</label>
                 <div class="input-icon">
                     <i class="fa-solid fa-phone icon"></i>
-                    <input type="tel" placeholder="(99) 99999-9999" required>
+                    <input type="tel" id="telefone" placeholder="(99) 99999-9999" required>
                 </div>
             </div>
 
@@ -91,16 +91,20 @@
                 <label>Senha</label>
                 <div class="input-icon">
                     <i class="fa-solid fa-lock icon"></i>
-                    <input type="password" placeholder="Mínimo 8 caracteres" required>
+                    <input type="password" id="senha" placeholder="Mínimo 8 caracteres" required>
+                    <i class="fa-solid fa-eye toggle-password" id="toggleSenha"></i>
                 </div>
+                <small class="error-message" id="senhaMsg"></small>
             </div>
 
             <div class="input-group">
                 <label>Confirmar senha</label>
                 <div class="input-icon">
                     <i class="fa-solid fa-lock icon"></i>
-                    <input type="password" placeholder="Digite a senha novamente" required>
+                    <input type="password" id="confirmarSenha" placeholder="Digite a senha novamente" required>
+                    <i class="fa-solid fa-eye toggle-password" id="toggleConfirmar"></i>
                 </div>
+                <small class="error-message" id="confirmarMsg"></small>
             </div>
 
             <button type="submit" class="btn-primary">
@@ -113,7 +117,8 @@
 
         </form>
     </div>
-    
+
+    <script src="script.js"></script>
 </body>
 
 </html>
